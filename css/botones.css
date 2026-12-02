@@ -1,0 +1,114 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 28px;
+  background-color: var(--texto);
+  color: var(--fondo);
+  border: 1px solid var(--texto);
+  border-radius: 30px;
+  font-family: var(--fuente-texto);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: var(--acento);
+  border-color: var(--acento);
+}
+
+.boton-borde {
+  background-color: transparent;
+  color: var(--texto);
+  border-color: #6e6c68;
+}
+
+.boton-borde:hover {
+  background-color: var(--texto);
+  border-color: var(--texto);
+  color: var(--fondo);
+}
+
+.boton-ancho {
+  width: 100%;
+}
+
+.boton-icono {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boton-icono:hover {
+  border-color: var(--texto);
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.boton-menu {
+  display: none;
+  background: none;
+  color: var(--texto);
+  cursor: pointer;
+}
+
+.barras,
+.barras::before,
+.barras::after {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: currentColor;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.barras {
+  position: relative;
+}
+
+.barras::before,
+.barras::after {
+  content: '';
+  position: absolute;
+  left: 0;
+}
+
+.barras::before {
+  top: -6px;
+}
+
+.barras::after {
+  top: 6px;
+}
+
+.menu-abierto .barras {
+  background-color: transparent;
+}
+
+.menu-abierto .barras::before {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.menu-abierto .barras::after {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+@media (max-width: 600px) {
+  .botones .boton {
+    width: 100%;
+  }
+}

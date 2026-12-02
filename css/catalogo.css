@@ -1,0 +1,47 @@
+.filtros {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto auto;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
+  scroll-margin-top: 20px;
+}
+
+.filtros label {
+  margin-bottom: 0;
+}
+
+.sin-resultados {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  padding: 50px 24px;
+}
+
+.sin-resultados .botones {
+  justify-content: center;
+}
+
+.sin-resultados p {
+  margin-top: 12px;
+}
+
+@media (max-width: 1000px) {
+  .filtros {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filtro-busqueda {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .filtros {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros .boton {
+    width: 100%;
+  }
+}

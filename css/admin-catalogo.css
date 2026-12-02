@@ -1,0 +1,151 @@
+.tarjeta-sesion h2 {
+  margin-bottom: 12px;
+}
+
+.lista-datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+}
+
+.lista-datos dt {
+  color: var(--texto-gris);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.lista-datos dd {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.dato .estado {
+  margin-bottom: 8px;
+}
+
+.resumen-lista {
+  margin-bottom: 12px;
+}
+
+.tabla-productos {
+  font-size: 14px;
+}
+
+.tabla-productos th,
+.tabla-productos td {
+  padding: 10px 12px;
+}
+
+.tabla-productos .sku {
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: var(--texto-gris);
+  white-space: nowrap;
+}
+
+.tabla-productos .form-precio {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.tabla-productos .entrada-chica {
+  width: 100px !important;
+}
+
+.tabla-productos .acciones-fila {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.tabla-productos .acciones-fila .boton {
+  width: 100%;
+}
+
+.fila-inactiva td {
+  opacity: 0.55;
+}
+
+.fila-inactiva td:last-child {
+  opacity: 1;
+}
+
+.form-precio {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.etiquetas-producto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.form-producto {
+  max-width: 900px;
+}
+
+.campo-imagen {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.campo-imagen input[type="file"] {
+  min-width: 0;
+}
+
+.nota-campo {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.casillas-producto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+}
+
+.casillas-producto .casilla {
+  margin-bottom: 0;
+}
+
+.form-alta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  align-items: flex-end;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.form-alta .campo {
+  flex: 1 1 220px;
+}
+
+.form-alta .boton {
+  margin-bottom: 20px;
+}
+
+.form-en-linea {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.form-en-linea input[type="text"] {
+  width: auto;
+  flex: 1 1 180px;
+  min-height: 42px;
+  padding: 6px 12px;
+}
+
+@media (max-width: 600px) {
+  .form-precio,
+  .campo-imagen {
+    flex-wrap: wrap;
+  }
+}

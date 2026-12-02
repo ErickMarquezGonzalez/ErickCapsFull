@@ -1,0 +1,127 @@
+.promo {
+  background-color: var(--texto);
+  color: var(--fondo);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+}
+
+.encabezado {
+  border-bottom: 1px solid var(--borde);
+}
+
+.encabezado .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  font-family: var(--fuente-titulos);
+  font-size: 30px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 14px;
+  color: var(--texto-gris);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+  color: var(--texto);
+}
+
+.menu a.activo {
+  color: var(--texto);
+  border-bottom-color: var(--acento);
+}
+
+@media (max-width: 1000px) {
+  .menu {
+    order: 3;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu a {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+}
+
+.menu-cuenta {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .con-menu .boton-menu {
+    display: flex;
+  }
+
+  .con-menu .menu {
+    display: none;
+  }
+
+  .con-menu.menu-abierto .menu {
+    display: block;
+  }
+
+  .con-menu .menu ul {
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid var(--borde);
+  }
+
+  .con-menu .menu a {
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--borde);
+  }
+
+  .con-menu .menu a.activo {
+    color: var(--acento);
+    border-bottom-color: var(--borde);
+  }
+
+  .con-menu .menu-cuenta {
+    display: block;
+  }
+
+  .con-menu .acciones-encabezado .saludo,
+  .con-menu .acciones-encabezado > .boton {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 24px;
+  }
+
+  .acciones-encabezado .boton-icono {
+    width: 44px;
+    height: 44px;
+  }
+}

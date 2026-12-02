@@ -1,0 +1,253 @@
+.panel-cuerpo {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.panel-lateral {
+  border-right: 1px solid var(--borde);
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logo {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.panel-lateral .logo {
+  font-size: 26px;
+}
+
+.panel-lateral ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.panel-lateral nav a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: var(--texto-gris);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.panel-lateral nav a:hover {
+  color: var(--texto);
+  background-color: var(--fondo-tarjeta);
+}
+
+.panel-lateral nav a.activo {
+  color: var(--fondo);
+  background-color: var(--texto);
+}
+
+.contador-menu {
+  position: static;
+}
+
+.panel-usuario {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borde);
+}
+
+.panel-principal {
+  padding: 36px 40px 60px;
+  min-width: 0;
+}
+
+.panel-titulo {
+  font-size: 40px;
+  margin-bottom: 24px;
+}
+
+.panel-principal h2 {
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+
+.panel-seccion {
+  margin-bottom: 36px;
+}
+
+.panel-barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.panel-barra form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.panel-barra input,
+.panel-barra select {
+  width: auto;
+  min-width: 200px;
+}
+
+.tarjetas-datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.dato {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.dato strong {
+  display: block;
+  font-size: 28px;
+  font-family: var(--fuente-titulos);
+}
+
+.acciones-fila {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.acciones-fila form {
+  display: inline;
+}
+
+.miniatura {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background-color: var(--claro);
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.rejilla-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 20px;
+}
+
+.rejilla-form .completo {
+  grid-column: 1 / -1;
+}
+
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.casilla input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--acento);
+}
+
+.entrada-chica {
+  width: 130px !important;
+  min-width: 0 !important;
+  min-height: 42px !important;
+  padding: 6px 12px !important;
+}
+
+.login-panel {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+@media (max-width: 900px) {
+  .panel-cuerpo {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-lateral {
+    position: static;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--borde);
+  }
+
+  .panel-lateral ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .panel-lateral.con-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    padding: 14px 20px;
+  }
+
+  .panel-lateral.con-menu .logo {
+    margin-right: auto;
+  }
+
+  .panel-lateral.con-menu .etiqueta {
+    margin: 0;
+  }
+
+  .panel-lateral.con-menu .boton-menu {
+    display: flex;
+  }
+
+  .panel-lateral.con-menu nav,
+  .panel-lateral.con-menu .panel-usuario {
+    display: none;
+    width: 100%;
+  }
+
+  .panel-lateral.con-menu.menu-abierto nav {
+    display: block;
+  }
+
+  .panel-lateral.con-menu.menu-abierto .panel-usuario {
+    display: flex;
+  }
+
+  .panel-lateral.con-menu ul {
+    flex-direction: column;
+  }
+
+  .panel-principal {
+    padding: 24px 20px 48px;
+  }
+
+  .rejilla-form {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,75 @@
+.titulo-cuenta {
+  font-size: 40px;
+  margin-bottom: 22px;
+}
+
+.pie-formulario {
+  margin-top: 20px;
+  text-align: center;
+  color: var(--texto-gris);
+}
+
+.pie-formulario.discreto {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.pie-formulario.discreto a {
+  color: var(--texto-gris);
+}
+
+.campos-dos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.texto-ayuda {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cuenta-titulo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cuenta-seccion {
+  padding-bottom: 60px;
+}
+
+.cuenta-seccion h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.cuenta-formularios {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 1000px) {
+  .cuenta-formularios {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .campos-dos {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-cuenta {
+    font-size: 32px;
+  }
+}

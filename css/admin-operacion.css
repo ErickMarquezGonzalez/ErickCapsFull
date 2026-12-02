@@ -1,0 +1,56 @@
+.texto-chico {
+  font-size: 13px;
+}
+
+.dato-texto {
+  font-size: 20px !important;
+  font-family: inherit !important;
+}
+
+.rejilla-detalle {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.rejilla-detalle h2 {
+  margin-bottom: 12px;
+}
+
+.filas-compra select {
+  min-width: 260px;
+}
+
+.mensaje-nuevo td {
+  background-color: var(--fondo-tarjeta);
+}
+
+.mensaje-leido td {
+  opacity: 0.75;
+}
+
+.etiqueta-nuevo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--acento);
+  color: var(--acento);
+}
+
+.texto-mensaje {
+  max-width: 420px;
+  white-space: normal;
+}
+
+.fila-inactiva td {
+  opacity: 0.55;
+}
+
+@media (max-width: 700px) {
+  .filas-compra select {
+    min-width: 180px;
+  }
+}
