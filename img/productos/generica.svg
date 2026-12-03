@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 537 465" width="537" height="465" role="img" aria-label="Ilustración de gorra">
+  <ellipse cx="268" cy="380" rx="190" ry="22" fill="#000" opacity=".45"/>
+  <path d="M120 300 C120 170 200 110 280 110 C370 110 430 175 430 300 Z" fill="#3a3a3a"/>
+  
+  <path d="M120 300 C120 170 200 110 280 110 C240 140 200 210 196 300 Z" fill="#fff" opacity=".08"/>
+  <path d="M110 300 L440 300 C470 300 505 318 505 338 C505 350 490 356 470 352 L150 330 C120 328 105 315 110 300 Z" fill="#3a3a3a"/>
+  <path d="M110 300 L440 300 C470 300 505 318 505 338 C505 350 490 356 470 352 L150 330 C120 328 105 315 110 300 Z" fill="#000" opacity=".25"/>
+  <circle cx="280" cy="112" r="9" fill="#3a3a3a" stroke="#000" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M280 112 C262 170 255 240 258 300" stroke="#000" stroke-opacity=".25" stroke-width="3" fill="none"/>
+  <text x="268" y="430" fill="#55534f" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="3">ERICK CAP'S</text>
+</svg>
