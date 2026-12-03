@@ -1,0 +1,251 @@
+input[type="password"],
+input[type="tel"],
+input[type="search"],
+select {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 18px;
+  background-color: #0e0e0e;
+  color: var(--texto);
+  border: 1px solid #6e6c68;
+  border-radius: 14px;
+  font-family: var(--fuente-texto);
+  font-size: 16px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--acento);
+  outline-offset: 1px;
+}
+
+.boton-chico {
+  min-height: 42px;
+  padding: 8px 20px;
+  font-size: 14px;
+}
+
+.boton-peligro {
+  background-color: transparent;
+  color: #ff8a80;
+  border-color: #7a2e2a;
+}
+
+.boton-peligro:hover {
+  background-color: #7a2e2a;
+  border-color: #7a2e2a;
+  color: var(--texto);
+}
+
+.acciones-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.carrito-icono {
+  position: relative;
+}
+
+.contador-carrito {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  background-color: var(--acento);
+  color: var(--fondo);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saludo {
+  color: var(--texto);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 6px;
+  border-bottom: 2px solid transparent;
+}
+
+.saludo:hover,
+.saludo.activo {
+  border-bottom-color: var(--acento);
+}
+
+.avisos {
+  padding-top: 20px;
+}
+
+.aviso {
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--borde);
+  background-color: var(--fondo-tarjeta);
+  margin-bottom: 10px;
+}
+
+.aviso-exito {
+  border-color: #2f6b3a;
+  color: #b9f0c4;
+}
+
+.aviso-error {
+  border-color: #7a2e2a;
+  color: #ffb4ab;
+}
+
+.aviso-info {
+  border-color: #6b5a2f;
+  color: #f7d9a6;
+}
+
+.error-campo {
+  color: #ffb4ab;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.tabla-contenedor {
+  position: relative;
+  overflow-x: auto;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.tabla th,
+.tabla td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--borde);
+  vertical-align: middle;
+}
+
+.tabla th {
+  color: var(--texto-gris);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--fondo-tarjeta);
+}
+
+.tabla tr:last-child td {
+  border-bottom: none;
+}
+
+.numero {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.estado {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  border: 1px solid var(--borde);
+}
+
+.estado-pendiente { color: #f7d9a6; border-color: #6b5a2f; }
+.estado-pagada    { color: #b9f0c4; border-color: #2f6b3a; }
+.estado-enviada   { color: #a8c8ff; border-color: #2f4a7a; }
+.estado-cancelada { color: #ffb4ab; border-color: #7a2e2a; }
+
+.tarjeta {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.formulario-angosto {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.enlace-acento {
+  color: var(--acento);
+}
+
+@media (max-width: 600px) {
+  .tarjeta {
+    padding: 22px;
+  }
+
+  .acciones-encabezado .boton-chico {
+    padding: 8px 14px;
+  }
+}
+
+.avisos-js .aviso {
+  margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+  .tabla-tarjetas thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tabla-tarjetas,
+  .tabla-tarjetas tbody,
+  .tabla-tarjetas tr {
+    display: block;
+  }
+
+  .tabla-tarjetas tr {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--borde);
+  }
+
+  .tabla-tarjetas tr:last-child {
+    border-bottom: none;
+  }
+
+  .tabla.tabla-tarjetas td {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: none;
+    text-align: right;
+  }
+
+  .tabla.tabla-tarjetas td[data-etiqueta] {
+    justify-content: space-between;
+  }
+
+  .tabla.tabla-tarjetas td:first-child:not([data-etiqueta]) {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 4px;
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .tabla-tarjetas td[data-etiqueta]::before {
+    content: attr(data-etiqueta);
+    color: var(--texto-gris);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+  }
+}
